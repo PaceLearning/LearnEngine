@@ -11,7 +11,7 @@
   <PropertyGroup>
     <PackageId>LearnEngine.Core</PackageId>
     <Version>0.4.0-preview.1</Version>
-    <Authors>PaceLearning</Authors>
+    <Authors>Andres</Authors>
     <Description>Helps an AI tutor decide what to do next: keeps odds on the state a learner is in from the signals the AI reports, and learns which teaching move works for that learner in that state.</Description>
     <RepositoryUrl>https://github.com/PaceLearning/LearnEngine</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
